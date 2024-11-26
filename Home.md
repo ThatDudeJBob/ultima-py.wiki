@@ -11,11 +11,16 @@ Welcome to the UltimaPy Wiki! This guide provides a complete overview of using U
 3. [Configuration](#configuration)
 4. [Getting Started](#getting-started)
 5. [SDK Modules](#sdk-modules)
-* [Art Module](#art-module)
-* [Animations Module](#animations-module)
+> * [Art Module](#art-module)
+> * [Animations Module](#animations-module)
+> * [Gumps Module](#gumps-module)
+> * [Hues Module](#hues-module)
+> * [Fonts Module](#fonts-module)
+> * [Skills Module](#skills-module)
 6. [Advanced Features](#advanced-features)
 7. [Contributing](#contributing)
 8. [License](#license)
+
 
 ---
 
