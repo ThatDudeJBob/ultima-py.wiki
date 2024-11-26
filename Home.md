@@ -32,5 +32,3 @@ UltimaPy is a Python library for rendering and extracting assets from Ultima Onl
 - Cross-platform compatibility (Linux, macOS, Windows).
 
 UltimaPy is inspired by the Ultima SDK and adapted for Python, offering a modern, flexible solution for developers.
-
----
