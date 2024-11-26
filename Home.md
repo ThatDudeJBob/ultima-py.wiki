@@ -1,6 +1,7 @@
-# UltimaPy Wiki: Comprehensive Guide
+# UltimaPyGuide
 
-Welcome to the UltimaPy Wiki! This guide provides a complete overview of using UltimaPy, a Python library for extracting and rendering assets from Ultima Online client files.
+Welcome to the UltimaPy Wiki! 
+This guide provides a complete overview of using UltimaPy, a Python library for extracting and rendering assets from Ultima Online client files.
 
 ---
 
